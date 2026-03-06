@@ -12,7 +12,7 @@ Python Packages
 
 Ollama
 - Running [Ollama](https://ollama.com/)
-- Model for translation. (fx [translategemma](ollama.com/library/translategemma))
+- Model for translation. (fx [translategemma](https://ollama.com/library/translategemma))
 
 ## How to use
 
